@@ -1,0 +1,12 @@
+name: Mon Premier Pipeline
+on: [push]  # Le déclencheur : se lance quand on fait un "push"
+
+jobs:
+  test-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dire bonjour
+        run: echo "Bonjour ! Je simule un test automatisé."
+      
+      - name: Vérifier quelque chose
+        run: echo "Le test est passé avec succès !"
