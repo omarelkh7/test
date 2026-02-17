@@ -10,3 +10,7 @@ jobs:
       
       - name: Vérifier quelque chose
         run: echo "Le test est passé avec succès !"
+      - name: Simuler un échec critique
+        run: |
+          echo "Oups ! Un test a échoué."
+          exit 1
